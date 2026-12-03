@@ -17,6 +17,159 @@
 
 <body>
 
+<!-- ================================= -->
+<!-- PANTALLA DE INICIO DE SESIÓN -->
+<!-- ================================= -->
+
+<section id="pantalla-acceso" class="pantalla-acceso">
+
+    <div class="acceso-contenedor">
+
+        <img src="logo-agrosmart.png"
+             alt="Logo AgroSmart"
+             class="acceso-logo">
+
+        <h1>Bienvenido a AgroSmart</h1>
+        <p>Tu invernadero inteligente comienza aquí</p>
+
+        <!-- INICIAR SESIÓN -->
+        <div id="formulario-login">
+
+            <h2>Iniciar sesión</h2>
+
+            <form id="login-form">
+
+                <label for="login-correo">Correo electrónico</label>
+                <input type="email"
+                       id="login-correo"
+                       placeholder="Ingresa tu correo"
+                       autocomplete="email"
+                       required>
+
+                <label for="login-password">Contraseña</label>
+
+                <div class="campo-password">
+                    <input type="password"
+                           id="login-password"
+                           placeholder="Ingresa tu contraseña"
+                           autocomplete="current-password"
+                           required>
+
+                    <button type="button"
+                            class="boton-ver-password"
+                            data-password="login-password"
+                            aria-label="Mostrar contraseña"
+                            aria-pressed="false">
+                        <span class="icono-ojo">◉</span>
+                    </button>
+                </div>
+
+                <button type="submit">Ingresar</button>
+
+            </form>
+
+            <p>¿No tienes una cuenta?
+                <button type="button" id="mostrar-registro">
+                    Crear cuenta
+                </button>
+            </p>
+
+        </div>
+
+        <!-- CREAR CUENTA -->
+        <div id="formulario-registro" hidden>
+
+            <h2>Crear una cuenta</h2>
+
+            <form id="registro-form">
+
+                <label for="registro-nombre">Nombre</label>
+                <input type="text"
+                       id="registro-nombre"
+                       placeholder="Tu nombre"
+                       autocomplete="name"
+                       required>
+
+                <label for="registro-correo">Correo electrónico</label>
+                <input type="email"
+                       id="registro-correo"
+                       placeholder="Ingresa tu correo"
+                       autocomplete="email"
+                       required>
+
+                <label for="registro-password">Contraseña</label>
+
+                <div class="campo-password">
+                    <input type="password"
+                           id="registro-password"
+                           placeholder="Crea una contraseña"
+                           autocomplete="new-password"
+                           required>
+
+                    <button type="button"
+                            class="boton-ver-password"
+                            data-password="registro-password"
+                            aria-label="Mostrar contraseña"
+                            aria-pressed="false">
+                        <span class="icono-ojo">◉</span>
+                    </button>
+                </div>
+
+                <label for="registro-confirmar">Confirmar contraseña</label>
+
+                <div class="campo-password">
+                    <input type="password"
+                           id="registro-confirmar"
+                           placeholder="Repite tu contraseña"
+                           autocomplete="new-password"
+                           required>
+
+                    <button type="button"
+                            class="boton-ver-password"
+                            data-password="registro-confirmar"
+                            aria-label="Mostrar contraseña"
+                            aria-pressed="false">
+                        <span class="icono-ojo">◉</span>
+                    </button>
+                </div>
+
+                <button type="submit">Registrarme</button>
+
+            </form>
+
+            <p>¿Ya tienes una cuenta?
+                <button type="button" id="mostrar-login">
+                    Iniciar sesión
+                </button>
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ANIMACIÓN AGROSMART -->
+
+<div id="intro-agrosmart" class="oculto">
+
+    <div class="logo-animado">
+
+        <object
+            id="logo-agrosmart-svg"
+            type="image/svg+xml"
+            data="agrosmart-logo-trazo-luminoso.svg"
+            aria-label="Animación del logo AgroSmart">
+        </object>
+
+    </div>
+
+</div>
+
+
+
+
+
     <!-- MENÚ LATERAL -->
     <header class="encabezado">
 
@@ -61,6 +214,10 @@
     </a>
 </nav>
 
+<button id="boton-cerrar-sesion" class="boton-cerrar-sesion">
+    ↪ Cerrar sesión
+</button>
+
     </header>
 
     <main>
@@ -91,8 +248,11 @@
     </div>
 
     <div class="inicio-planta">
-        🪴
-    </div>
+          <img
+        src="hoja-tecnologica.png"
+        alt="hoja-tecnologica"
+        class="imagen-hoja">
+</div>
 
     <!-- PANEL GENERAL -->
 
